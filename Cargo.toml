@@ -1,0 +1,16 @@
+[package]
+name = "rust-voice-bridge"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rodio = "0.19"
+hound = "3.5"
+tokio = { version = "1.0", features = ["full"] }
+axum = "0.7"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+ort = { version = "2.0.0-rc.15", default-features = false, features = ["std", "ndarray", "load-dynamic"] }
+ndarray = "0.15"
+zip = "0.6"
+hex = "0.4"
